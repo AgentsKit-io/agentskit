@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentHash": "a298f9edc6be66d758c53d2ca76aa17c6e741ceb8be7b7adaff7c22015b295dc",
+  "contentHash": "a3f041b1b9cdf1ca9de8d9c2d20c85a162ff964dfe184d0b256d52db8c339fc6",
   "contentHashAlgo": "sha256-semantic-v1",
-  "generatedAt": "2026-11-16T16:21:39.638Z",
+  "generatedAt": "2026-12-15T17:45:15.512Z",
   "project": {
     "name": "AgentsKit",
     "root": "."
@@ -15052,6 +15052,45 @@
       "contentHash": "711c1be1530a07d1c559d516b08adfe4a65f6a495267da49c486f199b16b3ffa"
     },
     {
+      "id": "module:packages/adapters/src/gateway/errors.ts",
+      "type": "module",
+      "title": "errors.ts",
+      "path": "packages/adapters/src/gateway/errors.ts",
+      "symbols": [
+        "GatewayCapError",
+        "GatewayErrorCodes"
+      ],
+      "tags": [
+        "module",
+        "ts",
+        "gateway"
+      ],
+      "contentHash": "ce7cd765eb994c93e9088afd17cd8fd93e4a7e6ef4168c3fde56c3f4924114b4"
+    },
+    {
+      "id": "module:packages/adapters/src/gateway/index.ts",
+      "type": "module",
+      "title": "index.ts",
+      "path": "packages/adapters/src/gateway/index.ts",
+      "symbols": [
+        "GatewayBudget",
+        "GatewayCallUsage",
+        "GatewayCapError",
+        "GatewayErrorCodes",
+        "GatewayOptions",
+        "GatewayPricing",
+        "createBudget",
+        "createGateway",
+        "estimateCostUsd"
+      ],
+      "tags": [
+        "module",
+        "ts",
+        "gateway"
+      ],
+      "contentHash": "4b9752b7aaed0cc853b783b1bdc7a5a3a5fc405551f04ae458fdc037b986ba56"
+    },
+    {
       "id": "module:packages/adapters/src/gemini.ts",
       "type": "module",
       "title": "gemini.ts",
@@ -16179,6 +16218,19 @@
       "contentHash": "cb7ac059b1f0aa928142ea6359d62c57c7355221b4c97656ee51589a15b3dc6c"
     },
     {
+      "id": "module:packages/adapters/tests/gateway.test.ts",
+      "type": "module",
+      "title": "gateway.test.ts",
+      "path": "packages/adapters/tests/gateway.test.ts",
+      "tags": [
+        "module",
+        "ts",
+        "test",
+        "tests"
+      ],
+      "contentHash": "10b968d3d1a457fea187fc056c4ddbcbedd392b5b682685192bcb337d879435a"
+    },
+    {
       "id": "module:packages/adapters/tests/gemini.test.ts",
       "type": "module",
       "title": "gemini.test.ts",
@@ -16545,7 +16597,7 @@
         "ts",
         "adapters"
       ],
-      "contentHash": "8ea4aa1fc8d9af92c677fdff313f94099dc9d2ef4d800f8908f0a79ed6ac6789"
+      "contentHash": "8228752e43c4cb87f46cdb00d19e238e4bf333631566f1ddbe1c6cb130e7cc96"
     },
     {
       "id": "module:packages/adapters/vitest.config.ts",
@@ -39463,8 +39515,8 @@
     "changes": {}
   },
   "inputs": {
-    "hash": "4baa78591210891197940a6adaa570046baa979d689833a08c79400a13ff66a8",
-    "fileCount": 2707,
+    "hash": "7be83b5e1dfe67c836f8e5d686f22da659b6aa9d1f88238b96f00bdb6040e593",
+    "fileCount": 2710,
     "projectionVersion": 2
   },
   "retrieval": {
@@ -39486,9 +39538,9 @@
   "projection": {
     "type": "retrieval-index",
     "schemaVersion": 1,
-    "contentHash": "65b5ff8a23f547b7dd64879eefe884ec0db76f989c37e7a435bec753b6afbd23",
+    "contentHash": "b1016836ba109bad7e1919d5377a5aa835b51670e773c5fdbe3a35c208c5f8d2",
     "contentHashAlgo": "sha256-semantic-v1",
-    "snapshotHash": "627329e5cd272cfc992c1ebe130499877fdd3b46c43825e5548827c4dc43db66",
+    "snapshotHash": "6be75169a028ef251889af921a5a32557962266222adcad76fe6e0cf5c70ca12",
     "overlayHash": "f99666ff9119084dd25c2974ae64eb6935ec2aa785ff5ad478fb9d541f7a5e94",
     "configurationHash": "d80c82274083d35277566814974f568159fa9b1442b2a41ee0931a2620d4f4a3",
     "lexiconVersion": 1,
@@ -39508,7 +39560,7 @@
     },
     "lexical": {
       "version": 1,
-      "documentCount": 2571,
+      "documentCount": 2575,
       "fieldNames": [
         "aliases",
         "body",
@@ -39519,13 +39571,13 @@
         "title"
       ],
       "averageFieldLength": {
-        "aliases": 3.0198366394399065,
-        "body": 60.73317775184753,
-        "headings": 3.871645274212369,
-        "path": 7.616880591209646,
-        "summary": 4.467133411124077,
-        "symbols": 7.596654998055231,
-        "title": 3.3858420847919097
+        "aliases": 3.0194174757281553,
+        "body": 60.63883495145631,
+        "headings": 3.865631067961165,
+        "path": 7.6151456310679615,
+        "summary": 4.460194174757282,
+        "symbols": 7.6,
+        "title": 3.3836893203883496
       }
     },
     "entries": [
@@ -40774,6 +40826,37 @@
           "outbound": []
         },
         "contentHash": "ea00c3f4a7cff9a2a58e3762a0ab9ce93a865f37704c53d9d3dca136bac193ea",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "area:packages/adapters/src/gateway",
+        "kind": "area",
+        "path": "packages/adapters/src/gateway",
+        "title": "gateway",
+        "aliases": [],
+        "tags": [
+          "area"
+        ],
+        "fields": {
+          "title": "gateway",
+          "headings": "",
+          "path": "packages/adapters/src/gateway",
+          "symbols": "",
+          "summary": "",
+          "body": "",
+          "aliases": "area"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "packageId": "package:@agentskit/adapters",
+          "inbound": [],
+          "outbound": []
+        },
+        "contentHash": "c1baf6209e414cdf6fcd8452701e70fccf073be47abb61900ee54e0af4ba3769",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -52146,7 +52229,7 @@
             }
           ]
         },
-        "contentHash": "a01f00bc1dfcf309d8e0fc9d1f778745753585cee30c26832f0d1dcf07e2cdad",
+        "contentHash": "a4d643ad3b960621f05208fa952c922364d2e90fda5491fb19365ad617fb70b0",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -105788,6 +105871,11 @@
           "packageId": "package:@agentskit/adapters",
           "inbound": [
             {
+              "kind": "imports",
+              "id": "module:packages/adapters/src/gateway/index.ts",
+              "confidence": "observed"
+            },
+            {
               "kind": "re-exports",
               "id": "module:packages/adapters/src/catalog/index.ts",
               "confidence": "observed"
@@ -108147,6 +108235,122 @@
           ]
         },
         "contentHash": "711c1be1530a07d1c559d516b08adfe4a65f6a495267da49c486f199b16b3ffa",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "module:packages/adapters/src/gateway/errors.ts",
+        "kind": "module",
+        "path": "packages/adapters/src/gateway/errors.ts",
+        "title": "errors.ts",
+        "aliases": [],
+        "symbols": [
+          "GatewayCapError",
+          "GatewayErrorCodes"
+        ],
+        "tags": [
+          "module",
+          "ts",
+          "gateway"
+        ],
+        "fields": {
+          "title": "errors.ts",
+          "headings": "",
+          "path": "packages/adapters/src/gateway/errors.ts",
+          "symbols": "GatewayCapError GatewayErrorCodes",
+          "summary": "",
+          "body": "",
+          "aliases": "module ts gateway"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "areaId": "area:packages/adapters/src/gateway",
+          "packageId": "package:@agentskit/adapters",
+          "inbound": [
+            {
+              "kind": "imports",
+              "id": "module:packages/adapters/src/gateway/index.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "re-exports",
+              "id": "module:packages/adapters/src/gateway/index.ts",
+              "confidence": "observed"
+            }
+          ],
+          "outbound": []
+        },
+        "contentHash": "ce7cd765eb994c93e9088afd17cd8fd93e4a7e6ef4168c3fde56c3f4924114b4",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
+        "id": "module:packages/adapters/src/gateway/index.ts",
+        "kind": "module",
+        "path": "packages/adapters/src/gateway/index.ts",
+        "title": "index.ts",
+        "aliases": [],
+        "symbols": [
+          "GatewayBudget",
+          "GatewayCallUsage",
+          "GatewayCapError",
+          "GatewayErrorCodes",
+          "GatewayOptions",
+          "GatewayPricing",
+          "createBudget",
+          "createGateway",
+          "estimateCostUsd"
+        ],
+        "tags": [
+          "module",
+          "ts",
+          "gateway"
+        ],
+        "fields": {
+          "title": "index.ts",
+          "headings": "",
+          "path": "packages/adapters/src/gateway/index.ts",
+          "symbols": "GatewayBudget GatewayCallUsage GatewayCapError GatewayErrorCodes GatewayOptions GatewayPricing createBudget createGateway estimateCostUsd",
+          "summary": "",
+          "body": "",
+          "aliases": "module ts gateway"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "areaId": "area:packages/adapters/src/gateway",
+          "packageId": "package:@agentskit/adapters",
+          "inbound": [
+            {
+              "kind": "imports",
+              "id": "module:packages/adapters/tests/gateway.test.ts",
+              "confidence": "observed"
+            }
+          ],
+          "outbound": [
+            {
+              "kind": "imports",
+              "id": "module:packages/adapters/src/catalog/pricing.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "imports",
+              "id": "module:packages/adapters/src/gateway/errors.ts",
+              "confidence": "observed"
+            },
+            {
+              "kind": "re-exports",
+              "id": "module:packages/adapters/src/gateway/errors.ts",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "4b9752b7aaed0cc853b783b1bdc7a5a3a5fc405551f04ae458fdc037b986ba56",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -113289,6 +113493,46 @@
         "confidence": "observed"
       },
       {
+        "id": "module:packages/adapters/tests/gateway.test.ts",
+        "kind": "module",
+        "path": "packages/adapters/tests/gateway.test.ts",
+        "title": "gateway.test.ts",
+        "aliases": [],
+        "tags": [
+          "module",
+          "ts",
+          "test",
+          "tests"
+        ],
+        "fields": {
+          "title": "gateway.test.ts",
+          "headings": "",
+          "path": "packages/adapters/tests/gateway.test.ts",
+          "symbols": "",
+          "summary": "",
+          "body": "",
+          "aliases": "module ts test tests"
+        },
+        "graph": {
+          "pagerank": 0,
+          "inboundLinks": 0,
+          "coveredBy": [],
+          "mentionedBy": [],
+          "packageId": "package:@agentskit/adapters",
+          "inbound": [],
+          "outbound": [
+            {
+              "kind": "imports",
+              "id": "module:packages/adapters/src/gateway/index.ts",
+              "confidence": "observed"
+            }
+          ]
+        },
+        "contentHash": "10b968d3d1a457fea187fc056c4ddbcbedd392b5b682685192bcb337d879435a",
+        "provenance": "observed",
+        "confidence": "observed"
+      },
+      {
         "id": "module:packages/adapters/tests/gemini.test.ts",
         "kind": "module",
         "path": "packages/adapters/tests/gemini.test.ts",
@@ -114505,7 +114749,7 @@
             }
           ]
         },
-        "contentHash": "8ea4aa1fc8d9af92c677fdff313f94099dc9d2ef4d800f8908f0a79ed6ac6789",
+        "contentHash": "8228752e43c4cb87f46cdb00d19e238e4bf333631566f1ddbe1c6cb130e7cc96",
         "provenance": "observed",
         "confidence": "observed"
       },
@@ -196858,7 +197102,7 @@
           ],
           "outbound": []
         },
-        "contentHash": "bf16a9b51382f5acdae0124d626859c9fbd7fd6e6851111a84304645f8912cd1",
+        "contentHash": "ad1982ac542c55678ac189df3d095ee5d99d9e7c126e5915ee54b580911eddd4",
         "provenance": "observed",
         "confidence": "observed",
         "ownershipId": "adapters"
