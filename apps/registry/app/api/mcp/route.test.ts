@@ -21,6 +21,7 @@ describe('MCP endpoint', () => {
   it('refuses a batch larger than MAX_BATCH without reading anything', async () => {
     const res = await post(Array.from({ length: MAX_BATCH + 1 }, (_, i) => call(i)))
     expect(res.status).toBe(400)
+    // net-unbounded-body-ignore: reads the route's own in-process Response, not an external body.
     expect(((await res.json()) as { error: { code: number } }).error.code).toBe(-32600)
     expect(fetchMock).not.toHaveBeenCalled()
   })
@@ -28,6 +29,7 @@ describe('MCP endpoint', () => {
   it('answers a batch of MAX_BATCH with one index read', async () => {
     const res = await post(Array.from({ length: MAX_BATCH }, (_, i) => call(i)))
     expect(res.status).toBe(200)
+    // net-unbounded-body-ignore: reads the route's own in-process Response, not an external body.
     expect((await res.json()) as unknown[]).toHaveLength(MAX_BATCH)
     expect(fetchMock).toHaveBeenCalledTimes(1)
   })
