@@ -1,9 +1,33 @@
-import { getRegistryIndex, getAgent } from '@/lib/registry'
+import { getRegistryIndex, getAgent, type RegistryAgentSummary } from '@/lib/registry'
 
 // MCP endpoint (JSON-RPC 2.0 over POST). Read-only tools over the registry.
 export const revalidate = 3600
 
 const SITE = 'https://registry.agentskit.io'
+/** Largest JSON-RPC batch accepted in one request. */
+export const MAX_BATCH = 20
+/** How long one isolate reuses the agent index before reading it again. */
+const INDEX_TTL_MS = 5 * 60 * 1000
+
+let cachedIndex: { at: number; value: Promise<RegistryAgentSummary[]> } | null = null
+
+/** The agent index, read at most once per isolate every INDEX_TTL_MS. A failed or empty read is not kept. */
+function registryIndex(now = Date.now()): Promise<RegistryAgentSummary[]> {
+  if (cachedIndex && now - cachedIndex.at < INDEX_TTL_MS) return cachedIndex.value
+  const value = getRegistryIndex()
+  cachedIndex = { at: now, value }
+  value.then((list) => {
+    if (list.length === 0 && cachedIndex?.value === value) cachedIndex = null
+  }, () => {
+    if (cachedIndex?.value === value) cachedIndex = null
+  })
+  return value
+}
+
+/** Test hook: forget the cached index. */
+export function resetIndexCache() {
+  cachedIndex = null
+}
 const CORS = {
   'access-control-allow-origin': '*',
   'access-control-allow-methods': 'GET, POST, OPTIONS',
@@ -40,9 +64,9 @@ const text = (obj: unknown) => ({ content: [{ type: 'text', text: typeof obj ===
 const err = (m: string) => ({ isError: true, content: [{ type: 'text', text: m }] })
 
 async function callTool(name: string, args: Record<string, any>) {
-  const index = await getRegistryIndex()
   switch (name) {
     case 'list_agents': {
+      const index = await registryIndex()
       const list = args.category ? index.filter((a) => a.category === args.category) : index
       return text({ count: list.length, agents: list })
     }
@@ -51,6 +75,7 @@ async function callTool(name: string, args: Record<string, any>) {
       return a ? text(a) : err(`Unknown agent: ${args.id}`)
     }
     case 'search_agents': {
+      const index = await registryIndex()
       const q = (args.query ?? '').toLowerCase()
       const res = index.filter((a) => {
         if (args.category && a.category !== args.category) return false
@@ -111,9 +136,24 @@ export async function POST(req: Request) {
   } catch {
     return Response.json({ jsonrpc: '2.0', id: null, error: { code: -32700, message: 'Parse error' } }, { status: 400, headers: CORS })
   }
-  const out = Array.isArray(payload)
-    ? (await Promise.all(payload.map(handleRpc))).filter(Boolean)
-    : await handleRpc(payload)
+  if (Array.isArray(payload) && payload.length > MAX_BATCH) {
+    return Response.json(
+      { jsonrpc: '2.0', id: null, error: { code: -32600, message: `Invalid Request: batch larger than ${MAX_BATCH}` } },
+      { status: 400, headers: CORS },
+    )
+  }
+  // Batch items run one after another, so one request never fans out into many parallel upstream reads.
+  let out: unknown
+  if (Array.isArray(payload)) {
+    const replies: unknown[] = []
+    for (const msg of payload) {
+      const reply = await handleRpc(msg)
+      if (reply) replies.push(reply)
+    }
+    out = replies
+  } else {
+    out = await handleRpc(payload)
+  }
   if (out == null || (Array.isArray(out) && out.length === 0)) {
     return new Response(null, { status: 202, headers: CORS })
   }
