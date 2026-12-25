@@ -189,8 +189,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/adapters
       '@agentskit/chat':
-        specifier: 0.4.1
-        version: 0.4.1(@agentskit/core@packages+core)(@agentskit/ink@0.10.16(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(@agentskit/react@packages+react)(@angular/common@21.2.28(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(ink@7.1.1(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(solid-js@1.9.21)(svelte@5.63.0)(vectra@0.15.0(@aws-sdk/credential-provider-node@3.973.2)(@huggingface/transformers@4.3.2(@types/node@26.6.12))(@smithy/signature-v4@5.7.6)(ws@8.23.4)(zod@4.6.7))(vue@3.5.48(typescript@6.0.3))
+        specifier: 0.5.0
+        version: 0.5.0(@agentskit/core@packages+core)(@agentskit/ink@0.10.16(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(@agentskit/react@packages+react)(@angular/common@21.2.28(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@opentelemetry/api@1.9.1)(@types/better-sqlite3@7.6.13)(@types/pg@8.23.1)(@upstash/redis@1.41.1)(better-sqlite3@13.2.0)(pg@8.23.1))(ink@7.1.1(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(solid-js@1.9.21)(svelte@5.63.0)(vectra@0.15.0(@aws-sdk/credential-provider-node@3.973.2)(@huggingface/transformers@4.3.2(@types/node@26.6.12))(@smithy/signature-v4@5.7.6)(ws@8.23.4)(zod@4.6.7))(vue@3.5.48(typescript@6.0.3))
       '@agentskit/core':
         specifier: workspace:*
         version: link:../../packages/core
@@ -705,8 +705,8 @@ importers:
   apps/registry:
     dependencies:
       '@agentskit/chat':
-        specifier: 0.4.1
-        version: 0.4.1(@agentskit/core@packages+core)(@agentskit/ink@0.10.16(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(@agentskit/react@packages+react)(@angular/common@21.2.28(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(ink@7.1.1(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(solid-js@1.9.21)(svelte@5.63.0)(vectra@0.15.0(@aws-sdk/credential-provider-node@3.973.2)(@huggingface/transformers@4.3.2(@types/node@26.6.12))(@smithy/signature-v4@5.7.6)(ws@8.23.4)(zod@4.6.7))(vue@3.5.48(typescript@6.0.3))
+        specifier: 0.5.0
+        version: 0.5.0(@agentskit/core@packages+core)(@agentskit/ink@0.10.16(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(@agentskit/react@packages+react)(@angular/common@21.2.28(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@opentelemetry/api@1.9.1)(@types/better-sqlite3@7.6.13)(@types/pg@8.23.1)(@upstash/redis@1.41.1)(better-sqlite3@13.2.0)(pg@8.23.1))(ink@7.1.1(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(solid-js@1.9.21)(svelte@5.63.0)(vectra@0.15.0(@aws-sdk/credential-provider-node@3.973.2)(@huggingface/transformers@4.3.2(@types/node@26.6.12))(@smithy/signature-v4@5.7.6)(ws@8.23.4)(zod@4.6.7))(vue@3.5.48(typescript@6.0.3))
       '@agentskit/core':
         specifier: workspace:*
         version: link:../../packages/core
@@ -1775,19 +1775,20 @@ packages:
       '@mlc-ai/web-llm':
         optional: true
 
-  '@agentskit/chat@0.4.1':
-    resolution: {integrity: sha512-IyfS5wYnvIQUdMw4hHEfwp3RUlKKWiKTEKEHamUiqjO/5NXIZBthwAqrLiP5mcwn2HkYoeiRDG0qkgL91Wg1/A==}
+  '@agentskit/chat@0.5.0':
+    resolution: {integrity: sha512-ygBMyfEBusQfs7t81LsnWDikTjfznV5ZEcR6JNR/i6R8F8jR2eyFNiJUTRSEv04GdDOMWhfzyvtMnrtnli5F6A==}
     peerDependencies:
       '@agentskit/angular': ^0.4.6
       '@agentskit/core': ^1.12.3
       '@agentskit/ink': ^0.10.1
-      '@agentskit/react': ^0.7.1
-      '@agentskit/react-native': ^0.4.4
-      '@agentskit/solid': ^0.4.4
-      '@agentskit/svelte': ^0.4.4
-      '@agentskit/vue': ^0.4.4
+      '@agentskit/react': '>=0.7.1 <1'
+      '@agentskit/react-native': '>=0.4.4 <1'
+      '@agentskit/solid': '>=0.4.4 <1'
+      '@agentskit/svelte': '>=0.4.4 <1'
+      '@agentskit/vue': '>=0.4.4 <1'
       '@angular/common': '>=18.1 <22'
       '@angular/core': '>=18.1 <22'
+      drizzle-orm: ^0.45.3
       ink: '>=7.1.0'
       react: '>=18'
       react-native: '*'
@@ -1813,6 +1814,8 @@ packages:
       '@angular/common':
         optional: true
       '@angular/core':
+        optional: true
+      drizzle-orm:
         optional: true
       ink:
         optional: true
@@ -10008,11 +10011,12 @@ snapshots:
       '@mlc-ai/web-llm': 0.2.89
     optional: true
 
-  '@agentskit/chat@0.4.1(@agentskit/core@packages+core)(@agentskit/ink@0.10.16(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(@agentskit/react@packages+react)(@angular/common@21.2.28(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(ink@7.1.1(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(solid-js@1.9.21)(svelte@5.63.0)(vectra@0.15.0(@aws-sdk/credential-provider-node@3.973.2)(@huggingface/transformers@4.3.2(@types/node@26.6.12))(@smithy/signature-v4@5.7.6)(ws@8.23.4)(zod@4.6.7))(vue@3.5.48(typescript@6.0.3))':
+  '@agentskit/chat@0.5.0(@agentskit/core@packages+core)(@agentskit/ink@0.10.16(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(@agentskit/react@packages+react)(@angular/common@21.2.28(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@opentelemetry/api@1.9.1)(@types/better-sqlite3@7.6.13)(@types/pg@8.23.1)(@upstash/redis@1.41.1)(better-sqlite3@13.2.0)(pg@8.23.1))(ink@7.1.1(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(solid-js@1.9.21)(svelte@5.63.0)(vectra@0.15.0(@aws-sdk/credential-provider-node@3.973.2)(@huggingface/transformers@4.3.2(@types/node@26.6.12))(@smithy/signature-v4@5.7.6)(ws@8.23.4)(zod@4.6.7))(vue@3.5.48(typescript@6.0.3))':
     dependencies:
       '@agentskit/core': link:packages/core
       '@agentskit/eval': 0.4.19
       '@agentskit/memory': 0.11.14(vectra@0.15.0(@aws-sdk/credential-provider-node@3.973.2)(@huggingface/transformers@4.3.2(@types/node@26.6.12))(@smithy/signature-v4@5.7.6)(ws@8.23.4)(zod@4.6.7))
+      '@agentskit/net': 0.2.4
       '@agentskit/statechart': 0.2.1
       tslib: 2.9.1
       zod: 4.6.7
@@ -10021,6 +10025,7 @@ snapshots:
       '@agentskit/react': link:packages/react
       '@angular/common': 21.2.28(@angular/core@21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2)
       '@angular/core': 21.2.28(@angular/compiler@21.2.28)(rxjs@7.8.2)(zone.js@0.16.4)
+      drizzle-orm: 0.45.4(@cloudflare/workers-types@5.20261217.1)(@opentelemetry/api@1.9.1)(@types/better-sqlite3@7.6.13)(@types/pg@8.23.1)(@upstash/redis@1.41.1)(better-sqlite3@13.2.0)(pg@8.23.1)
       ink: 7.1.1(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1)
       react: 19.3.1
       react-native: 0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1)
@@ -13532,7 +13537,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@25.9.13)(@vitest/coverage-v8@5.1.2)(happy-dom@21.0.4)(jsdom@30.1.3(@noble/hashes@2.5.1))(msw@2.15.0(@types/node@25.9.13)(typescript@6.0.3))(vite@8.4.5(@types/node@25.9.13)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1)(sass@1.109.0)(terser@5.51.4)(tsx@4.23.16)(yaml@2.9.1))
+      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(happy-dom@21.0.4)(jsdom@30.1.3(@noble/hashes@2.5.1))(msw@2.15.0(@types/node@26.6.12)(typescript@6.0.3))(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1)(sass@1.109.0)(terser@5.51.4)(tsx@4.23.16)(yaml@2.9.1))
 
   '@vitest/istanbul-lib-coverage@2.2.0': {}
 

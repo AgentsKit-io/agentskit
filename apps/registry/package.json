@@ -16,7 +16,7 @@
     "deploy:vinext": "vinext-cloudflare deploy"
   },
   "dependencies": {
-    "@agentskit/chat": "0.4.1",
+    "@agentskit/chat": "0.5.0",
     "@agentskit/core": "workspace:*",
     "@agentskit/react": "workspace:*",
     "@vinext/cloudflare": "^1.2.0",
