@@ -148,7 +148,7 @@ export const PROVIDER_REGISTRY = [
     catalogId: 'togetherai',
     env: { status: 'required', keys: ['TOGETHER_API_KEY'] },
     reachability: { status: 'supported', url: 'https://api.together.xyz/v1/models' },
-    defaultModel: { status: 'known', id: 'deepseek-ai/DeepSeek-R1' },
+    defaultModel: { status: 'known', id: 'deepseek-ai/DeepSeek-V4.1-Flash' },
   },
   {
     id: 'fireworks',

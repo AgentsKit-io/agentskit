@@ -21,17 +21,25 @@ type CrossSpawnParse = (command: string, args: string[], options: { cwd?: string
 // resolution path instead of re-implementing cmd.exe quoting.
 const parse = (crossSpawn as unknown as { _parse: CrossSpawnParse })._parse
 
+// cross-spawn escapes `%` as `%%cd:~,%` so cmd.exe never expands %VAR%; it must stay intact.
+const PERCENT_ESCAPE = '%%cd:~,%'
+const META_CHARS = /([()\][!^"`<>&|;, *?])/g
+
 // A .cmd/.bat that forwards `%*` (every npm shim, including global ones in
 // %APPDATA%\npm) makes cmd.exe parse the arguments twice, so `&`, `|`, `^`, `"`
-// must be escaped twice. cross-spawn only does that for node_modules\.bin;
-// apply it to every batch file so `x&y` never runs `y` as a command.
+// must be escaped twice. cross-spawn's helper escapes them once (and rejects line
+// breaks); the second pass here skips its `%` escapes, which expand only once.
+function batchArgument(arg: string): string {
+  return escape.argument(arg).split(PERCENT_ESCAPE).map(part => part.replace(META_CHARS, '^$1')).join(PERCENT_ESCAPE)
+}
+
 /** Escape a Windows batch command and arguments for cmd.exe invocation.
  *
  * @param command Command path.
  * @param args Arguments passed to the batch file.
  * @returns cmd.exe `/d /s /c` arguments. */
 export function batchCommandLine(command: string, args: readonly string[]): string[] {
-  const line = [escape.command(normalize(command)), ...args.map(arg => escape.argument(arg, true))].join(' ')
+  const line = [escape.batchCommand(normalize(command)), ...args.map(batchArgument)].join(' ')
   return ['/d', '/s', '/c', `"${line}"`]
 }
 
@@ -59,7 +67,9 @@ export function resolveCommand(
   const isBatch = parsed.options.windowsVerbatimArguments === true && /\.(?:cmd|bat)$/i.test(parsed.file ?? '')
   return {
     command: parsed.command,
-    args: isBatch ? batchCommandLine(command, args) : parsed.args,
+    // Run the shim by its resolved path: cmd.exe sets a wrong %~dp0 for a quoted bare name.
+    // /e:on and /v:off are what the `%` and `!` escapes rely on.
+    args: isBatch ? ['/e:on', '/v:off', ...batchCommandLine(parsed.file ?? command, args)] : parsed.args,
     windowsVerbatimArguments: parsed.options.windowsVerbatimArguments === true,
     found: parsed.file !== undefined,
   }
