@@ -43,7 +43,7 @@
     "provenance": true
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.1.0"
   },
   "scripts": {
     "build": "tsup",
