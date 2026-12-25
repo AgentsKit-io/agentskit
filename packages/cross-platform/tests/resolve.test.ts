@@ -62,6 +62,13 @@ describe('batchCommandLine', () => {
     expect(line?.startsWith('"') && line.endsWith('"')).toBe(true)
   })
 
+  it('neutralizes %VAR%, doubles backslashes before a quote and rejects line breaks', () => {
+    const line = (arg: string) => batchCommandLine('C:\\tool.cmd', [arg])[3]
+    expect(line('%PATH%')).toBe('""C:\\tool.cmd" ^^^"%%cd:~,%PATH%%cd:~,%^^^""')
+    expect(line('a\\\\"&b')).toBe('""C:\\tool.cmd" ^^^"a\\\\\\\\\\^^^"^^^&b^^^""')
+    expect(() => line('a\r\nb')).toThrow(TypeError)
+  })
+
   it.runIf(process.platform === 'win32')('is applied to batch files found on PATH', async () => {
     const { mkdtemp, writeFile } = await import('node:fs/promises')
     const { tmpdir } = await import('node:os')

@@ -10,7 +10,7 @@ describe('catalog pricing', () => {
   })
 
   it('getCachedCost is synchronous and reads the snapshot', () => {
-    const cost = getCachedCost('openai', 'o3')
+    const cost = getCachedCost('openai', 'gpt-4o')
     expect(cost?.input).toBeTypeOf('number')
   })
 
@@ -29,14 +29,14 @@ describe('catalog pricing', () => {
     const fetchImpl = vi.fn(async () => {
       throw new Error('network down')
     })
-    const out = await resolveCost('openai', 'o3', { live: true, fetchImpl: fetchImpl as unknown as typeof fetch })
+    const out = await resolveCost('openai', 'gpt-4o', { live: true, fetchImpl: fetchImpl as unknown as typeof fetch })
     expect(out.source).toBe('cache')
     expect(out.cost?.input).toBeTypeOf('number')
   })
 
   it('falls back to cache on non-200', async () => {
     const fetchImpl = vi.fn(async () => new Response('nope', { status: 503 }))
-    const out = await resolveCost('openai', 'o3', { live: true, fetchImpl: fetchImpl as unknown as typeof fetch })
+    const out = await resolveCost('openai', 'gpt-4o', { live: true, fetchImpl: fetchImpl as unknown as typeof fetch })
     expect(out.source).toBe('cache')
   })
 })
