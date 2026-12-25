@@ -38,7 +38,7 @@ overrides:
   '@agentskit/doc-bridge>minimatch': '>=11.0.8 <12'
   glob@>=9.0.0 <14.0.6: '>=14.0.6 <15'
   minimatch@>=11.0.0 <11.0.8: '>=11.0.8 <12'
-  mermaid@>=12.3.0 <13: 12.2.0
+  mermaid@>=12.3.0 <13: 12.3.0
   '@opentelemetry/api': '>=1.9.1 <1.10.0'
   parse5@>=7.0.0 <8.1.1: '>=8.1.1 <9'
   domutils@<4.1.0: '>=4.1.0 <5'
@@ -6331,8 +6331,8 @@ packages:
   electron-to-chromium@1.5.513:
     resolution: {integrity: sha512-JVZ/CPo464h3W7kSoNzxEa4ddkBcHN+7g7Fb0TggXL/pWBDrAVqs01AH3eYrvUIsRxARl05Y2C42QYVVqFgYvA==}
 
-  elkjs@0.9.3:
-    resolution: {integrity: sha512-f/ZeWvW/BCXbhGEf1Ujp29EASo/lk1FDnETgNKwJrsVvGZhUWCZyg3xLJjAsxfOmt8KjswHmI5EwCQcPMpOYhQ==}
+  elkjs@0.12.2:
+    resolution: {integrity: sha512-YC42gyUwsOeKWB/EVTr1abEnNhDEoz+qeLshCBufNW0qrJPcxk+/s1lih4Sbke4BOgjficJGvJ2D9jL/QTC/ew==}
 
   emoji-regex-xs@2.0.1:
     resolution: {integrity: sha512-1QFuh8l7LqUcKe24LsPUNzjrzJQ7pgRwp1QMcZ5MX6mFplk2zQ08NVCM84++1cveaUUYtcCYHmeFEuNg16sU4g==}
@@ -7762,8 +7762,8 @@ packages:
   mermaid@11.17.2:
     resolution: {integrity: sha512-V6K3C8EBdEsPFZXSKMJe6ppQOENxuHARr9GvHX4hh47lAbhMRD9qf4oEK7LoaRQxULMa80/qt5gHO73aCleBBg==}
 
-  mermaid@12.2.0:
-    resolution: {integrity: sha512-w7nr/SFrLO7BaVTs3dQTvYSV6nYSBj0Yy9DjBhsIJtAcHqRzXSq4Pg32ujHZ/AdWsAMNEvvhbm5dt9E2tOiHzw==}
+  mermaid@12.3.0:
+    resolution: {integrity: sha512-4113TdXeLAsMruJ79OpFL5O8+LTFXhQqZ260rF3tgUmiNAtRm4Uume04I+65PRN6yZ69J4f8rVYWW8zRk65UYw==}
     engines: {node: '>=22.12.0'}
 
   metro-babel-transformer@0.88.2:
@@ -10064,7 +10064,7 @@ snapshots:
       ink: 7.1.1(@types/react@19.3.4)(react-devtools-core@8.0.1)(react@19.3.1)
       knap: 0.6.0
       mdast-util-to-string: 4.0.0
-      mermaid: 12.2.0
+      mermaid: 12.3.0
       minimatch: 11.0.21
       packageurl-js: 2.0.1
       react: 19.3.1
@@ -13532,7 +13532,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@25.9.13)(@vitest/coverage-v8@5.1.2)(happy-dom@21.0.4)(jsdom@30.1.3(@noble/hashes@2.5.1))(msw@2.15.0(@types/node@25.9.13)(typescript@6.0.3))(vite@8.4.5(@types/node@25.9.13)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1)(sass@1.109.0)(terser@5.51.4)(tsx@4.23.16)(yaml@2.9.1))
+      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(happy-dom@21.0.4)(jsdom@30.1.3(@noble/hashes@2.5.1))(msw@2.15.0(@types/node@26.6.12)(typescript@6.0.3))(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1)(sass@1.109.0)(terser@5.51.4)(tsx@4.23.16)(yaml@2.9.1))
 
   '@vitest/istanbul-lib-coverage@2.2.0': {}
 
@@ -14644,7 +14644,7 @@ snapshots:
 
   electron-to-chromium@1.5.513: {}
 
-  elkjs@0.9.3: {}
+  elkjs@0.12.2: {}
 
   emoji-regex-xs@2.0.1: {}
 
@@ -16265,7 +16265,7 @@ snapshots:
       ts-dedent: 2.3.0
       uuid: 14.0.3
 
-  mermaid@12.2.0:
+  mermaid@12.3.0:
     dependencies:
       '@braintree/sanitize-url': 7.1.2
       '@iconify/utils': 3.1.8
@@ -16281,7 +16281,7 @@ snapshots:
       dagre-d3-es: 7.0.14
       dayjs: 1.11.23
       dompurify: 3.5.2
-      elkjs: 0.9.3
+      elkjs: 0.12.2
       es-toolkit: 1.54.0
       katex: 0.18.10
       khroma: 2.1.0
@@ -16289,7 +16289,6 @@ snapshots:
       roughjs: 4.6.6
       stylis: 4.4.0
       ts-dedent: 2.3.0
-      uuid: 14.0.3
 
   metro-babel-transformer@0.88.2:
     dependencies:
