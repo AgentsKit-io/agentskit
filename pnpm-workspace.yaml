@@ -54,7 +54,7 @@ overrides:
   # mermaid 12.3+ brings elkjs 0.12, dual-licensed with GPL-3.0, which Dependency Review denies
   "mermaid@>=12.3.0 <13": "12.2.0"
   # the OpenTelemetry SDK 2.x peers stop below api 1.10
-  "@opentelemetry/api": ">=1.9.1 <1.10.0"
+  "@opentelemetry/api": ">=1.9.1 <1.11.0"
   # GHSA-wp8c-jm64-5g84, GHSA-42h4-gpjh-8xhf, GHSA-67qx-9g9r-35qr; cheerio (via vectra) still asks for the unfixed majors.
   # domutils 4 no longer re-exports isTag, which patches/ restores for css-select and cheerio-select.
   "parse5@>=7.0.0 <8.1.1": ">=8.1.1 <9"
