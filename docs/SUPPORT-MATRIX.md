@@ -14,27 +14,27 @@ CI on the default branch: **green**.
 
 | Package | Version | Status | Internal consumers | Consumer live | CI green | No breaking (4 versions) | Docs | 1.0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `@agentskit/adapters` | 1.0.0 | supported | apps/ask-backend, apps/docs-next, apps/example-edge, apps/example-embedded, apps/example-rag-chat, apps/example-react, apps/example-webllm, AgentsKit-io/agentskit-registry | ✅ | ✅ | ✅ | ✅ | 1.x |
+| `@agentskit/adapters` | 1.1.0 | supported | apps/ask-backend, apps/docs-next, apps/example-edge, apps/example-embedded, apps/example-rag-chat, apps/example-react, apps/example-webllm, AgentsKit-io/agentskit-registry | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/angular` | 1.0.0 | supported | AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
-| `@agentskit/cli` | 0.14.1 | experimental | — | — | — | — | — | — |
+| `@agentskit/cli` | 0.14.2 | experimental | — | — | — | — | — | — |
 | `@agentskit/core` | 1.15.0 | supported | apps/ask-backend, apps/docs-next, apps/example-discord-bot, apps/example-edge, apps/example-embedded, apps/example-ink, apps/example-rag-chat, apps/example-react, apps/example-runtime, apps/example-slack-bot, apps/example-teams-bot, apps/example-webllm, apps/registry, apps/visual-react, AgentsKit-io/agentskit-chat, AgentsKit-io/agentskit-registry | ✅ | ✅ | ✅ | ✅ | 1.x |
-| `@agentskit/cross-platform` | 1.0.0 | supported | apps/docs-next, AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
-| `@agentskit/eval` | 1.0.0 | supported | apps/docs-next, apps/example-dspy, AgentsKit-io/agentskit-chat, AgentsKit-io/agentskit-registry | ✅ | ✅ | ✅ | ✅ | 1.x |
+| `@agentskit/cross-platform` | 1.0.1 | supported | apps/docs-next, AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
+| `@agentskit/eval` | 1.0.1 | supported | apps/docs-next, apps/example-dspy, AgentsKit-io/agentskit-chat, AgentsKit-io/agentskit-registry | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/ink` | 1.0.0 | supported | apps/example-ink, AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/integrations` | 0.9.0 | experimental | — | — | — | — | — | — |
-| `@agentskit/mcp` | 0.6.0 | experimental | — | — | — | — | — | — |
+| `@agentskit/mcp` | 0.6.1 | experimental | — | — | — | — | — | — |
 | `@agentskit/memory` | 1.0.0 | supported | apps/docs-next, apps/example-ink, AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/net` | 1.0.0 | supported | apps/docs-next, AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/observability` | 1.0.0 | supported | apps/docs-next, AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/rag` | 1.0.0 | supported | apps/ask-backend, apps/docs-next, apps/example-rag-chat, AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/react` | 1.0.0 | supported | apps/docs-next, apps/example-multi-agent, apps/example-rag-chat, apps/example-react, apps/example-webllm, apps/registry, apps/visual-react, AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/react-native` | 1.0.0 | supported | AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
-| `@agentskit/runtime` | 1.0.0 | supported | apps/docs-next, apps/example-discord-bot, apps/example-embedded, apps/example-flow, apps/example-runtime, apps/example-slack-bot, apps/example-teams-bot, AgentsKit-io/agentskit-registry | ✅ | ✅ | ✅ | ✅ | 1.x |
-| `@agentskit/sandbox` | 1.0.0 | supported | apps/docs-next | ✅ | ✅ | ✅ | ✅ | 1.x |
+| `@agentskit/runtime` | 1.0.1 | supported | apps/docs-next, apps/example-discord-bot, apps/example-embedded, apps/example-flow, apps/example-runtime, apps/example-slack-bot, apps/example-teams-bot, AgentsKit-io/agentskit-registry | ✅ | ✅ | ✅ | ✅ | 1.x |
+| `@agentskit/sandbox` | 1.0.1 | supported | apps/docs-next | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/skills` | 1.0.0 | supported | apps/docs-next, apps/example-multi-agent, apps/example-runtime, AgentsKit-io/agentskit-registry | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/solid` | 1.0.0 | supported | AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/statechart` | 1.0.0 | supported | AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/svelte` | 1.0.0 | supported | AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/templates` | 0.5.10 | experimental | — | — | — | — | — | — |
-| `@agentskit/tools` | 1.0.0 | supported | apps/ask-backend, apps/docs-next, AgentsKit-io/agentskit-registry | ✅ | ✅ | ✅ | ✅ | 1.x |
+| `@agentskit/tools` | 1.0.1 | supported | apps/ask-backend, apps/docs-next, AgentsKit-io/agentskit-registry | ✅ | ✅ | ✅ | ✅ | 1.x |
 | `@agentskit/vue` | 1.0.0 | supported | AgentsKit-io/agentskit-chat | ✅ | ✅ | ✅ | ✅ | 1.x |

@@ -285,7 +285,7 @@
           "docs/STABILITY.md",
           "scripts/readme-fixtures.test.mjs"
         ],
-        "sourceHash": "sha256:3ea08469afa808aaaff8e6a5ce705cb467593d09f21af849bbf1101e9b31db8d"
+        "sourceHash": "sha256:f93acbba3e0ff256df412b5b4bace7d47b9bd19056c972b646a8ba91daf2b959"
       },
       "exceptions": []
     },
@@ -441,7 +441,7 @@
           "docs/STABILITY.md",
           "scripts/readme-fixtures.test.mjs"
         ],
-        "sourceHash": "sha256:149751227d378d993bbf09fa61ac782eec14a0f2159cdf40f8fa0422342ba76a"
+        "sourceHash": "sha256:c4b4c731849ddac8e6ac0a5e38111671c9287ccc315df79336ef9c0c3b69cbdb"
       },
       "exceptions": []
     },
@@ -597,7 +597,7 @@
           "docs/STABILITY.md",
           "scripts/readme-fixtures.test.mjs"
         ],
-        "sourceHash": "sha256:34ca3fb4384a871ccd7026c26b8b9cc3e0108c8aed342b21d73048fbd28e42a8"
+        "sourceHash": "sha256:74a343148338f484195757309f931c926de146c1c363c1a0d55c89a2ce4a1c46"
       },
       "exceptions": []
     },
@@ -886,7 +886,7 @@
       "commands": [
         {
           "id": "install",
-          "command": "npx -y @agentskit/mcp@0.6.0 --tools fetch,search",
+          "command": "npx -y @agentskit/mcp@0.6.1 --tools fetch,search",
           "test": "packages/mcp/tests/server.test.ts",
           "testCommand": "pnpm --filter @agentskit/mcp test"
         }
@@ -909,7 +909,7 @@
           "docs/STABILITY.md",
           "scripts/readme-fixtures.test.mjs"
         ],
-        "sourceHash": "sha256:1033816be8866545ab9e5a1ae174786495d93bcf8d8f51db392588a5b360b109"
+        "sourceHash": "sha256:a636f55b429c82de9c08a431354af0e509ea82eb694b7a65365584a80c50949c"
       },
       "exceptions": []
     },
@@ -1455,7 +1455,7 @@
           "docs/STABILITY.md",
           "scripts/readme-fixtures.test.mjs"
         ],
-        "sourceHash": "sha256:c1cd3a571ee94cdd8afd7ac17a39f63a50b6fed71227d5814617d8414f41ff38"
+        "sourceHash": "sha256:4f01714af2725ed76694cc345b22bf5a9273b080398ddc7ded9893fda75d9028"
       },
       "exceptions": []
     },
@@ -1533,7 +1533,7 @@
           "docs/STABILITY.md",
           "scripts/readme-fixtures.test.mjs"
         ],
-        "sourceHash": "sha256:d95059dafb7c516ae0eb39e050a1bba1b9b60290543a682cf6b429a96615c510"
+        "sourceHash": "sha256:7f96f670aa8852f272e8959c5025c14fe197a09002d6719a1333d9f397e3c947"
       },
       "exceptions": []
     },
@@ -1611,7 +1611,7 @@
           "docs/STABILITY.md",
           "scripts/readme-fixtures.test.mjs"
         ],
-        "sourceHash": "sha256:db3b8dc5d5b0afeb1bea6a7fd12d7181e74132b62809247458da8c5c2fb70f52"
+        "sourceHash": "sha256:061161ff8e020a6f9367e81bc95b372be5cf3f32c4995c8558742f0de68ab4ef"
       },
       "exceptions": []
     },
@@ -2157,7 +2157,7 @@
           "docs/STABILITY.md",
           "scripts/readme-fixtures.test.mjs"
         ],
-        "sourceHash": "sha256:dc9ac7d875c2ec06d5d1d52a0b285a653672400f874e996145380aa7d3aa7533"
+        "sourceHash": "sha256:976c30b0a1261cde8ad84ce3ad531ec7acb57a233e6e0a840bf97b22f1d8e88d"
       },
       "exceptions": []
     },
