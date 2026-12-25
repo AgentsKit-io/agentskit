@@ -12,7 +12,7 @@ onlyBuiltDependencies:
   - workerd
 overrides:
   seroval: ">=1.6.11 <2"
-  source-map-js: "1.2.2"
+  source-map-js: "1.2.3"
   serialize-javascript: ">=7.0.5 <8"
   # GHSA-3pq3-5fj3-cg6v, GHSA-542g-h47m-68v8, GHSA-r4gj-5m52-g5wh
   axios: ">=1.21.0 <2"
