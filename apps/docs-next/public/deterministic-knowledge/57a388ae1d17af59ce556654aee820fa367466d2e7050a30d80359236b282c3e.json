@@ -8,7 +8,7 @@
     {
       "id": "claim.catalog-models",
       "kind": "restricted-faq",
-      "label": "10803 models",
+      "label": "10867 models",
       "match": {
         "type": "exact",
         "values": [
@@ -18,7 +18,7 @@
         ]
       },
       "answer": {
-        "markdown": "The verified AgentsKit ledger currently reports **10803 models**. The public conservative floor is 10000.",
+        "markdown": "The verified AgentsKit ledger currently reports **10867 models**. The public conservative floor is 10000.",
         "citations": [
           {
             "id": "claim-catalog-models",
@@ -2444,5 +2444,5 @@
       }
     }
   ],
-  "contentHash": "sha256:526b0a2b751b0ff111a8c4ddde42eacd6fe88554774c1342a084b8c32e97bc52"
+  "contentHash": "sha256:57a388ae1d17af59ce556654aee820fa367466d2e7050a30d80359236b282c3e"
 }
