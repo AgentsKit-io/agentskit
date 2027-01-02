@@ -12,7 +12,7 @@ permissions:
 jobs:
   analysis:
     name: Scorecard analysis
-    uses: AgentsKit-io/.github/.github/workflows/scorecard.yml@1664307a0481656065b2881f42a272efb0d6b32e # main
+    uses: AgentsKit-io/.github/.github/workflows/scorecard.yml@ee11e8476a3c1be6a8c3c050743e147c8ff09ad1 # main
     permissions:
       contents: read
       id-token: write

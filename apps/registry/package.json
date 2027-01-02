@@ -16,7 +16,7 @@
     "deploy:vinext": "vinext-cloudflare deploy"
   },
   "dependencies": {
-    "@agentskit/chat": "0.4.1",
+    "@agentskit/chat": "0.7.0",
     "@agentskit/core": "workspace:*",
     "@agentskit/react": "workspace:*",
     "@vinext/cloudflare": "^1.2.0",
@@ -32,7 +32,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "2.2.2",
+    "@cloudflare/vite-plugin": "2.2.3",
     "@tailwindcss/postcss": "^4.3.3",
     "@types/mdx": "^2.0.14",
     "@types/node": "^26.6.5",
@@ -40,11 +40,11 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.2",
     "@vitejs/plugin-rsc": "^0.5.38",
-    "cf": "1.2.0",
+    "cf": "1.4.0",
     "postcss": "^8.5.31",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3",
-    "vite": "8.4.5",
+    "vite": "8.4.6",
     "vitest": "^5.0.5"
   }
 }
